@@ -1,0 +1,19 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# User uploads (resumes, generated scorecards) never belong in git
+uploads/
+
+# Logs and editor files
+*.log
+.vscode/
+.idea/
