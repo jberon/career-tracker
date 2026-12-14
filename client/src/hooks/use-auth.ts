@@ -23,9 +23,11 @@ export function useAuth() {
     queryFn: getQueryFn({ on401: "returnNull" }),
   });
 
-  // Each account has its own data, so drop everything cached for the previous session
+  // Each account has its own data, so drop everything cached for the previous session.
+  // Keep the "/api/auth/me" query itself and update it: the screen is watching it, and
+  // removing it (as queryClient.clear() did) left the page stuck until a reload.
   const resetAndSet = (u: AuthUser | null) => {
-    queryClient.clear();
+    queryClient.removeQueries({ predicate: (query) => query.queryKey[0] !== "/api/auth/me" });
     queryClient.setQueryData(["/api/auth/me"], u);
   };
 
