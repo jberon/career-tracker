@@ -15,6 +15,7 @@ Career Tracker turns a long, open-ended job search into one clear next step at a
 - [Who it's for](#whos-it-for)
 - [Design principles](#design-principles)
 - [Feature tour](#feature-tour)
+- [How this was built](#how-this-was-built)
 - [Tech stack](#tech-stack)
 - [Quick start](#quick-start)
 - [Configuration](#configuration)
@@ -58,6 +59,13 @@ More of what's inside:
 - **Project backlog:** AI-generated portfolio project ideas with difficulty and time estimates.
 - **Certifications, wins, hiring tips, important files,** and an AI coach chat.
 - **Opt-in emails:** a daily check-in and a weekly recap, sent only to your own account email and off by default.
+
+## How this was built
+
+I'm an AI product leader, not a software engineer. I decided who Career Tracker is for and how it should feel to use, and AI coding agents wrote the code on Replit. Claude helped prepare the repository for publishing.
+
+- **The product calls.** The [design principles](#design-principles) are the brief in short: calm by default, one focus at a time, plain language, and progress that rewards effort, not only results.
+- **The checks.** Twelve tests cover the weekly scorecard: partial progress earns partial credit, bonuses are capped and every grade band is checked. One test makes sure the encouragement never uses an exclamation point, because calm is a rule here, not a style.
 
 ## Tech stack
 
