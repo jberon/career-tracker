@@ -4,6 +4,8 @@
 
 Career Tracker turns a long, open-ended job search into one clear next step at a time. It keeps your applications, follow-ups, outreach, and practice projects in one predictable place, and uses AI to help with the parts that take the most energy: cover letters, recruiter messages, and interview prep.
 
+**Try it:** [the live app](https://career-assist.replit.app). Create an account to get started.
+
 ![Today's Game Plan](docs/screenshots/game-plan.png)
 
 ---
