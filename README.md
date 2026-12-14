@@ -6,7 +6,9 @@ Career Tracker turns a long, open-ended job search into one clear next step at a
 
 **Try it:** [the live app](https://career-assist.replit.app). Create an account to get started.
 
-![Today's Game Plan](docs/screenshots/game-plan.png)
+![Walkthrough of the live app: three setup steps (welcome, daily goals and comfort settings), Today's Game Plan, and a gentle reminder to check email for replies](docs/images/walkthrough.gif)
+
+<sub>A 17-second walkthrough of the live app, captured screen by screen.</sub>
 
 ---
 
